@@ -35,14 +35,23 @@ ob_start();
                 <div class="col-md-3">
                     <label for="pid" class="form-label">Product ID <span class="text-danger" aria-hidden="true">*</span></label>
                     <input name="product_num" id="pid" type="text" class="form-control" placeholder="Enter Product ID" value="<?php echo isset($aproduct) ? htmlspecialchars($aproduct['fld_product_num']) : ''; ?>" required>
+                    <div class="invalid-feedback">
+                        Please enter the Product ID.
+                    </div>
                 </div>
                 <div class="col-md-3">
                     <label for="name" class="form-label">Name <span class="text-danger" aria-hidden="true">*</span></label>
                     <input name="product_name" id="name" type="text" class="form-control" placeholder="Enter Product Name" value="<?php echo isset($aproduct) ? htmlspecialchars($aproduct['fld_product_name']) : ''; ?>" required>
+                    <div class="invalid-feedback">
+                        Please enter the Product Name.
+                    </div>
                 </div>
                 <div class="col-md-3">
                     <label for="price" class="form-label">Price <span class="text-danger" aria-hidden="true">*</span></label>
                     <input name="product_price" id="price" type="number" class="form-control" placeholder="Enter Price" value="<?php echo isset($aproduct) ? htmlspecialchars($aproduct['fld_product_price']) : ''; ?>" required min="0" step="0.01">
+                    <div class="invalid-feedback">
+                        Please enter the Price (0 or more).
+                    </div>
                 </div>
                 <div class="col-md-3">
                 <label for="brand" class="form-label">Brand <span class="text-danger" aria-hidden="true">*</span></label>
@@ -56,6 +65,9 @@ ob_start();
                         <option value="<?= htmlspecialchars($brand) ?>" <?= $selectedBrand === $brand ? 'selected' : '' ?>><?= htmlspecialchars($brand) ?></option>
                     <?php endforeach; ?>
                 </select>
+                <div class="invalid-feedback">
+                    Please select a Brand.
+                </div>
                 </div>
  
                 <div class="col-md-3">
@@ -70,6 +82,9 @@ ob_start();
                         <option value="<?= htmlspecialchars($material) ?>" <?= $selectedMaterial === $material ? 'selected' : '' ?>><?= htmlspecialchars($material) ?></option>
                     <?php endforeach; ?>
                 </select>
+                <div class="invalid-feedback">
+                        Please select the Material.
+                    </div>
                 </div>
  
                 <div class="col-md-3">
@@ -84,15 +99,24 @@ ob_start();
                         <option value="<?= htmlspecialchars($profile) ?>" <?= $selectedProfile === $profile ? 'selected' : '' ?>><?= htmlspecialchars($profile) ?></option>
                     <?php endforeach; ?>
                 </select>
+                <div class="invalid-feedback">
+                        Please select the Profile.
+                    </div>
                 </div>
                  
                 <div class="col-md-3">
                     <label for="quantity" class="form-label">Quantity <span class="text-danger" aria-hidden="true">*</span></label>
                     <input name="product_quantity" id="quantity" type="number" class="form-control" placeholder="Enter Quantity" value="<?php echo isset($aproduct) ? htmlspecialchars($aproduct['fld_product_quantity']) : ''; ?>" required min="0">
+                    <div class="invalid-feedback">
+                        Please enter the Quantity (0 or more).
+                    </div>
                 </div>
                 <div class="col-md-3">
                     <label for="product_image" class="form-label">Image</label>
                     <input name="product_image" id="product_image" type="text" class="form-control" placeholder="Enter image filename" value="<?php echo isset($aproduct) ? htmlspecialchars($aproduct['fld_product_image'] ?? '') : ''; ?>" required>
+                    <div class="invalid-feedback">
+                        Please enter the Image Filename.
+                    </div>
                 </div>
             </div>
              
