@@ -42,7 +42,7 @@ ob_start();
                     <label for="quantity" class="form-label">Quantity <span class="text-danger" aria-hidden="true">*</span></label>
                     <input name="quantity" id="quantity" type="number" class="form-control" min="1" value="<?= htmlspecialchars($adetail['fld_order_detail_quantity'] ?? '1') ?>" required>
                     <div class="invalid-feedback">
-                        Please enter the Quanlity (1 or more).
+                        Please enter the Quantity (1 or more).
                     </div>
                 </div>
             </div>
