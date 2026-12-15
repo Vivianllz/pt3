@@ -33,6 +33,9 @@ ob_start();
                 <div class="col-md-4">
                     <label for="order_date" class="form-label">Order Date <span class="text-danger" aria-hidden="true">*</span></label>
                     <input name="order_date" id="order_date" type="date" class="form-control" value="<?= htmlspecialchars($orderDate) ?>" required>
+                    <div class="invalid-feedback">
+                        Please enter the Order Date.
+                    </div>
                 </div>
                 <div class="col-md-4">
                     <label for="staff_num" class="form-label">Staff <span class="text-danger" aria-hidden="true">*</span></label>
@@ -42,6 +45,9 @@ ob_start();
                             <option value="<?= htmlspecialchars($staff['fld_staff_num']) ?>" <?= (($aorder['fld_staff_num'] ?? '') == $staff['fld_staff_num']) ? 'selected' : '' ?>><?= htmlspecialchars($staff['fld_staff_num'] . ' - ' . $staff['fld_staff_name']) ?></option>
                         <?php endforeach; ?>
                 </select>
+                <div class="invalid-feedback">
+                        Please select the Staff.
+                    </div>
                 </div>
                 <div class="col-md-4">
                     <label for="customer_num" class="form-label">Customer <span class="text-danger" aria-hidden="true">*</span></label>
@@ -51,6 +57,9 @@ ob_start();
                             <option value="<?= htmlspecialchars($customer['fld_customer_num']) ?>" <?= (($aorder['fld_customer_num'] ?? '') == $customer['fld_customer_num']) ? 'selected' : '' ?>><?= htmlspecialchars($customer['fld_customer_num'] . ' - ' . $customer['fld_customer_name']) ?></option>
                         <?php endforeach; ?>
                     </select>
+                    <div class="invalid-feedback">
+                        Please select the Customer.
+                    </div>
                 </div>
 
             </div>

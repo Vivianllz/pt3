@@ -36,19 +36,31 @@ ob_start();
                 <div class="col-md-3">
                     <label for="staff_num" class="form-label">Staff ID <span class="text-danger" aria-hidden="true">*</span></label>
                     <input name="staff_num" id="staff_num" type="text" class="form-control" placeholder="Enter Staff ID" value="<?php echo isset($astaff) ? htmlspecialchars($astaff['fld_staff_num']) : ''; ?>"                    required>
+                    <div class="invalid-feedback">
+                        Please enter the Staff ID.
+                    </div>
                 </div>
                 <div class="col-md-3">
                     <label for="staff_name" class="form-label">Name <span class="text-danger" aria-hidden="true">*</span></label>
                     <input name="staff_name" id="staff_name" type="text" class="form-control" placeholder="Enter Staff Name" value="<?php echo isset($astaff) ? htmlspecialchars($astaff['fld_staff_name']) : ''; ?>" required>
+                    <div class="invalid-feedback">
+                        Please enter the Staff Name.
+                    </div>
                 </div>
                 <div class="col-md-3">
                     <label for="staff_phone" class="form-label">Phone Number <span class="text-danger" aria-hidden="true">*</span></label>
                     <input name="staff_phone" id="staff_phone" class="form-control" placeholder="Enter Phone Number" value="<?php echo isset($astaff) ? htmlspecialchars($astaff['fld_staff_phone']) : ''; ?>" required>
+                    <div class="invalid-feedback">
+                        Please enter the Phone Number.
+                    </div>
                 </div>
  
                 <div class="col-md-3">
                     <label for="staff_email" class="form-label">Email Address <span class="text-danger">*</span></label>
                     <input name="staff_email" id="staff_email" type="email" class="form-control" placeholder="Enter Email Address" value="<?php echo isset($astaff) ? htmlspecialchars($astaff['fld_staff_email']) : ''; ?>" required>
+                    <div class="invalid-feedback">
+                        Please enter the Email Address.
+                    </div>
                 </div>
 
             </div>
