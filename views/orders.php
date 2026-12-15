@@ -36,6 +36,7 @@ ob_start();
                     <div class="invalid-feedback">
                         Please enter the Order Date.
                     </div>
+                    <!--因为写了默认值所以这个提示框没意义啊-->
                 </div>
                 <div class="col-md-4">
                     <label for="staff_num" class="form-label">Staff <span class="text-danger" aria-hidden="true">*</span></label>

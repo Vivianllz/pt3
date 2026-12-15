@@ -44,6 +44,7 @@ ob_start();
                     <div class="invalid-feedback">
                         Please enter the Quantity (1 or more).
                     </div>
+                    <!--因为写了默认值等于1所以这个提示框也没意义啊-->
                 </div>
             </div>
             <hr class="mt-4 mb-3">
